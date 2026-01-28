@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Veda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<audio id="rememberMusic" src="audio/hatirlamak.mp3" preload="auto"></audio>
+<body>
+
+<!-- GATE -->
+<div id="gate" class="gate">
+  <h1>Hatırlamak mı, unutmak mı?</h1>
+  <div class="choices">
+    <button data-choice="remember">Hatırlamak</button>
+    <button data-choice="letgo">Unutmak</button>
+  </div>
+</div>
+
+<!-- SITE -->
+<div id="site" class="site hidden">
+
+  <!-- HATIRLAMAK EXTRA -->
+  <section id="remember-extra" class="remember-extra hidden">
+    <div class="timeline">
+<div class="time-item">
+  <span class="dot"></span>
+  <div class="memory">
+    <img src="img/1.jpg">
+    <p>Bir gün.</p>
+  </div>
+</div>
+
+<div class="time-item">
+  <span class="dot"></span>
+  <div class="memory">
+    <img src="img/2.jpg">
+    <p>Bir an.</p>
+  </div>
+</div>
+
+<div class="time-item">
+  <span class="dot"></span>
+  <div class="memory">
+    <img src="img/3.jpg">
+    <p>Acı sessizce işlediğinde.</p>
+  </div>
+</div>
+
+
+      <div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/4.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+      <div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/5.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/6.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/7.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/8.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/9.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/10.jpg" alt="">
+          <p>Hiç unutmayacağım.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/11.jpg" alt="">
+          <p>:)</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/12.jpg" alt="">
+          <p>Mutlu ol.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/13.jpg" alt="">
+          <p>O gitmedi.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/14.jpg" alt="">
+          <p>Sağlığına dikkat et.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/15.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/16.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/17.jpg" alt="">
+          <p>Üzgünüm.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/18.jpg" alt="">
+          <p>:(</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/19.jpg" alt="">
+          <p>Biraz daha.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/20.jpg" alt="">
+          <p>Salıncağa bak biri var.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/21.jpg" alt="">
+          <p>Huzur.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/22.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/23.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/24.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/25.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/26.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/27.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/28.jpg" alt="">
+          <p>Unutma.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/29.jpg" alt="">
+          <p>Hatırla.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/30.jpg" alt="">
+          <p>Keyfini çıkart</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/31.jpg" alt="">
+          <p>Sen çok şey oldun.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/32.jpg" alt="">
+          <p>Dünya seni hak etmedi.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/33.jpg" alt="">
+          <p>Onlar hep mutlu olacaklar.</p>
+        </div>
+      </div>
+
+<div class="time-item">
+        <span class="dot"></span>
+        <div class="memory">
+          <img src="img/34.jpg" alt="">
+          <p>Hep beraber olacaklar.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Veda</h1>
+  </header>
+
+  <!-- CONTENT -->
+  <section class="content">
+    <p>
+      Bazı hikâyeler yarım kalır.<br>
+      Bazı sözler tutulmaz .<br><br>
+      Yaslandığımız duvarlar yerle bir olur .<br>
+      En nihayetinde her şey son bulur.
+    </p>
+  </section>
+
+  <section class="content">
+    <p>
+      Teşekkür ederim.<br>
+       Huzurlu bir teşekkür.
+    </p>
+  </section>
+
+  <section class="content final">
+    <p>Umalımda hatıralar mutlu kalsın .</p>
+  </section>
+
+  <p id="final-line" class="final-line">
+    Tutulmayan sözler.
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

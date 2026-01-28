@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #0e0e0e;
+  color: #eaeaea;
+  overflow-x: hidden;
+}
+
+/* GATE */
+.gate {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.gate h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.choices button {
+  background: transparent;
+  border: 1px solid #aaa;
+  color: #aaa;
+  padding: 12px 28px;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.choices button:hover {
+  background: #aaa;
+  color: #0e0e0e;
+}
+
+.hidden {
+  display: none;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+.content {
+  padding: 120px 20%;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1.2s ease;
+}
+
+.content.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.final {
+  text-align: center;
+  font-style: italic;
+}
+
+.final-line {
+  opacity: 0;
+  margin: 200px 0;
+  text-align: center;
+  transition: opacity 2s;
+}
+
+/* REMEMBER */
+body.remember {
+  background: #111;
+  color: #f0e6d6;
+}
+
+/* TIMELINE */
+.remember-extra {
+  padding: 120px 15%;
+}
+
+.timeline {
+  border-left: 1px solid rgba(212,175,55,0.3);
+}
+
+.time-item {
+  position: relative;
+  margin-bottom: 120px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1.2s;
+}
+
+.time-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dot {
+  position: absolute;
+  left: -7px;
+  top: 10px;
+  width: 12px;
+  height: 12px;
+  background: #d4af37;
+  border-radius: 50%;
+}
+
+.memory img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+/* HATIRLAMAK – ALTIN ARKA PLAN */
+body.remember::before {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  background-image:
+    radial-gradient(circle at 30% 40%, rgba(212,175,55,0.18), transparent 45%),
+    radial-gradient(circle at 70% 60%, rgba(212,175,55,0.14), transparent 50%);
+  animation: drift 80s linear infinite;
+  z-index: -1;
+  pointer-events: none;
+}
+
+@keyframes drift {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-6%, -6%); }
+}
+.memory img {
+  width: 100%;
+  max-width: 420px;   /* FOTOĞRAF BOYUTU */
+  height: auto;
+  display: block;
+  margin: 0 auto 16px;
+  border-radius: 8px;
+}
